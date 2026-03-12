@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css" />
+    <title>Ascii-Art-Web</title>
+</head>
+<body>
+
+    <!-- Splash Screen -->
+    <div id="welcome">
+        <h1 id="welc">Welcome To Ascii Project !</h1>
+    </div>
+
+    <h1 id="header">Ascii Art Web !</h1>
+
+    <form action="/ascii-art" method="POST">
+        <div id="bod">
+            <textarea id="area" name="text" rows="5" required placeholder="Type here.."></textarea>
+            
+            <div id="banner1">
+                <label><input type="radio" name="banner" value="standard" checked> Standard</label>
+                <label><input type="radio" name="banner" value="shadow"> Shadow</label>
+                <label><input type="radio" name="banner" value="thinkertoy"> Thinkertoy</label>
+            </div>
+
+            <div id="button-group">
+                <button type="submit" id="btn">Generate</button>
+                <button type="reset" id="clear-btn">Clear</button>
+            </div>
+        </div>
+    </form>
+
+    <!-- ΜΟΝΟ ΕΝΑ output-section -->
+    <div id="output-section">
+        {{if .Error}}
+            <div id="error-message">⚠️ {{.Error}}</div>
+        {{else if .Result}}
+            <pre id="text1">{{.Result}}</pre>
+        {{else}}
+            <p class="hint">Type something and press Generate!</p>
+        {{end}}
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
