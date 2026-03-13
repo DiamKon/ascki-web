@@ -1,4 +1,4 @@
-# 🎨 ASCII Art Web Project
+# 🎨 ASCII Art Web stylize Project
 
 
 # Project Overview
@@ -19,7 +19,7 @@ An interactive web application built with Go that transforms plain text into sty
 
 ```
 git clone https://github.com
-cd ascii-art-web
+cd stylize
 ```
 ## Run the server:
 
